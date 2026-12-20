@@ -100,19 +100,19 @@ pat.getPatientDetails()
 
 ```
 Enter Employee Details:
-Name: Dharani
+Name: Aashika
 Age: 28
 Employee ID: EMP101
 Department: Cyber Security
 
 Enter Patient Details:
-Name: Arun
+Name: Thamana
 Age: 35
 Patient ID: PAT205
 Disease: Fever
 
 --- Employee Details ---
-Name: Dharani
+Name: Sameera
 Age: 28
 Employee ID: EMP101
 Department: Cyber Security
